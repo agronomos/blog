@@ -1,0 +1,31 @@
+# Secretos y variables locales
+.env
+docker/.env
+
+# Copias y artefactos operativos
+backups/
+*.sql
+*.sql.gz
+*.tar
+*.tar.gz
+*.tgz
+
+# Logs
+*.log
+logs/
+
+# Archivos del sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Python (scripts auxiliares)
+__pycache__/
+*.pyc
+
+# Terraform (si se añade en el futuro)
+.terraform/
+*.tfstate
+*.tfstate.*
