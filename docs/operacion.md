@@ -1,13 +1,24 @@
 # Operación del Entorno
 
 ## Entorno objetivo
-- VPS única para desarrollo y producción: `${SERVER_HOST}`
-- Usuario operativo: `${SERVER_SSH_USER}`
-- Plataforma: Oracle Cloud ARM Free Tier
-- Alias SSH local: `${SERVER_SSH_ALIAS}` (definido en `~/.ssh/config`)
-- Política de acceso: solo clave SSH, sin contraseña
+- VPS única para desarrollo y producción.
+- Política de acceso: solo clave SSH, sin contraseña.
+- Toda la información concreta de host, usuario y acceso se define en `docker/.env`.
+
+Variables requeridas en `docker/.env`:
+- `SERVER_HOST`
+- `SERVER_SSH_USER`
+- `SERVER_SSH_PORT`
+- `SERVER_SSH_ALIAS`
+- `SERVER_PLATFORM`
 
 ## Acceso al servidor
+```bash
+ssh "${SERVER_SSH_USER}@${SERVER_HOST}"
+```
+
+Opcional (si usas alias local):
+
 ```bash
 ssh "${SERVER_SSH_ALIAS}"
 ```

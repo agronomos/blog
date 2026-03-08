@@ -39,6 +39,7 @@ La infraestructura debe ser:
 - Sin servicios de IA ejecutándose en el servidor
 
 La operación diaria del servidor y sus comandos se documentan en `docs/operacion.md`.
+Los valores concretos de host, usuario y credenciales se definen exclusivamente en `docker/.env`.
 
 ---
 

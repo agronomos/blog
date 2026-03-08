@@ -17,6 +17,10 @@ Toda la documentación, cambios y comunicación técnica de este repositorio se 
 - `docker/`: definición de servicios y variables de entorno.
 - `scripts/`: automatizaciones operativas.
 
+## Política de datos sensibles
+- Toda la información de host, usuario y credenciales se configura en `docker/.env`.
+- El repositorio solo versiona `docker/.env.example` como plantilla sin secretos.
+
 ## Inicio rápido (operador)
 ```bash
 docker compose -f docker/docker-compose.yml config
